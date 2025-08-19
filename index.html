@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sai Lakshmi Tichnavi - Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #1f2937;
+      color: #fff;
+      padding: 1.5rem 2rem;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 12px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+    }
+    section {
+      padding: 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      margin-bottom: 1rem;
+      color: #222;
+    }
+    .grid {
+      display: grid;
+      gap: 1rem;
+    }
+    .skills-grid {
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    }
+    .card {
+      background: #fff;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #1f2937;
+      color: #fff;
+      margin-top: 2rem;
+    }
+    .contact a {
+      margin: 0 10px;
+      color: #0077b5;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Bokka Jai Sai Lakshmi Jahnavi</h1>
+    <p>Data Engineer | Python | SQL | Spark | Airflow</p>
+    <nav>
+      <a href="#profile">Profile</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Project</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Profile -->
+  <section id="profile">
+    <h2>Profile</h2>
+    <p>
+      Data Engineer with 3 years of experience in designing, developing, and optimizing data pipelines
+      and ETL workflows. Skilled in Python, SQL, Airflow, Spark, and Big Data technologies, with a proven
+      track record of delivering high-performance, scalable, and reliable data solutions.
+    </p>
+  </section>
+
+  <!-- Technical Skills -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills-grid grid">
+      <div class="card">
+        <h3>Programming Languages</h3>
+        <p>Python, SQL, C++</p>
+      </div>
+      <div class="card">
+        <h3>Big Data Technologies</h3>
+        <p>Spark, PySpark, Spark SQL, Hadoop</p>
+      </div>
+      <div class="card">
+        <h3>Cloud Computing</h3>
+        <p>Azure SQL, ADF, Databricks, Amazon S3, AWS Glue, AWS EC2, Athena</p>
+      </div>
+      <div class="card">
+        <h3>Data Engineering Tools</h3>
+        <p>Data Modelling, Data Warehousing, ETL/ELT Pipelines</p>
+      </div>
+      <div class="card">
+        <h3>Orchestration</h3>
+        <p>Apache Airflow, Apache Oozie</p>
+      </div>
+      <div class="card">
+        <h3>Others</h3>
+        <p>Jenkins, SonarQube, Git, CI/CD, Docker, Kubernetes, Linux Shell Scripting</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+<section id="experience">
+  <h2>Experience</h2>
+
+  <div class="card">
+    <h3>Optum Global Solutions – Senior Software Engineer</h3>
+    <p><strong>July 2022 – Present</strong></p>
+    <ul>
+      <li>Migrated Oozie workflows to Airflow DAGs, optimizing configurations and building reliable pipelines using Python & Bash.</li>
+      <li>Developed custom Python & Spark utilities for automated data quality checks, large-scale updates, and database maintenance, improving efficiency by 30%.</li>
+      <li>Automated ETL workflows for MySQL migration, Excel–CSV conversion, and SQL Alchemy-based scripts under complex conditions.</li>
+      <li>Implemented scalable ingestion pipelines integrating APIs, cloud storage (AWS S3, Azure SQL), and big data frameworks.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>LinuxWorld Informatics Pvt Ltd – MLOps Engineer Intern</h3>
+    <p><strong>May 2021 – August 2021 | Remote, India</strong></p>
+    <ul>
+      <li>Implemented CI/CD pipelines using Jenkins and Docker to streamline ML model deployment.</li>
+      <li>Analyzed model performance, achieving a 15% increase in accuracy and a 20% reduction in false positives.</li>
+      <li>Developed and deployed advanced ML models, including a cyber-attack prediction system (confusion matrix) and a character recognition system for car number plates.</li>
+      <li>Showcased expertise in AI-driven security and image processing through real-world applications.</li>
+    </ul>
+  </div>
+</section>
+
+  <!-- Project -->
+  <section id="projects">
+    <h2>Project</h2>
+    <div class="card">
+      <h3>Medical Data Extraction</h3>
+      <p><strong>Tech Stack:</strong> Python, FastAPI, OpenCV, PyTesseract, ChatGPT API</p>
+      <ul>
+        <li>Designed and developed a pipeline to extract structured data from medical records for healthcare quality evaluation.</li>
+        <li>Integrated ChatGPT API with custom prompts to extract key clinical fields from unstructured text.</li>
+        <li>Implemented fallback mechanisms for API rate limits, processing thousands of charts reliably.</li>
+        <li>Applied OCR & image processing to scanned medical docs, improving accuracy & automation.</li>
+      </ul>
+      <a href="https://github.com/yourgithub/medical-data-extraction" target="_blank">View Project</a>
+    </div>
+  </section>
+
+<!-- Education -->
+<section id="education">
+  <h2>Education</h2>
+  <div class="card">
+    <h3>National Institute of Technology, Silchar</h3>
+    <p>Bachelor of Technology in Electrical Engineering – May 2022</p>
+    <p><strong>Location:</strong> Silchar, Assam</p>
+    <p><strong>CGPA:</strong> 8.46</p>
+  </div>
+
+  <div class="card">
+    <h3>Tirumala Mahila Junior Kalasala, Rajahmundry</h3>
+    <p>Board of Intermediate Education – May 2018</p>
+    <p><strong>Location:</strong> Rajahmundry, Andhra Pradesh</p>
+    <p><strong>Grade:</strong> 97.6%</p>
+  </div>
+
+  <div class="card">
+    <h3>Aditya School, Palakollu</h3>
+    <p>Board of Secondary Education – May 2016</p>
+    <p><strong>Location:</strong> Palakollu, Andhra Pradesh</p>
+    <p><strong>Grade:</strong> 9.8 CGPA</p>
+  </div>
+</section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p class="contact">
+      <a href="mailto:jahnavib241@gmail.com">Email</a> |
+      <a href="https://github.com/Jahnavi241/" target="_blank">GitHub</a> |
+      <a href="https://www.linkedin.com/in/lakshmijahnavib/" target="_blank">LinkedIn</a>
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © <span id="year"></span> Sai Lakshmi Tichnavi. Built with ❤️
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
