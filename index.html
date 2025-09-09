@@ -1,207 +1,384 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sai Lakshmi Tichnavi - Portfolio</title>
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      background-color: #f9f9f9;
-      color: #333;
-    }
-    header {
-      background: #1f2937;
-      color: #fff;
-      padding: 1.5rem 2rem;
-      text-align: center;
-    }
-    nav a {
-      margin: 0 12px;
-      text-decoration: none;
-      color: #fff;
-      font-weight: bold;
-    }
-    section {
-      padding: 2rem;
-      max-width: 1000px;
-      margin: auto;
-    }
-    h2 {
-      margin-bottom: 1rem;
-      color: #222;
-    }
-    .grid {
-      display: grid;
-      gap: 1rem;
-    }
-    .skills-grid {
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    }
-    .card {
-      background: #fff;
-      padding: 1rem;
-      border-radius: 8px;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
-    }
-    footer {
-      text-align: center;
-      padding: 1rem;
-      background: #1f2937;
-      color: #fff;
-      margin-top: 2rem;
-    }
-    .contact a {
-      margin: 0 10px;
-      color: #0077b5;
-      text-decoration: none;
-      font-weight: bold;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bokka Jai Sai Lakshmi Jahnavi - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom styles for hover effects and subtle animations */
+        .group:hover .group-hover-translate-y-[-2px] {
+            transform: translateY(-2px);
+        }
+        .group:hover .group-hover-scale-105 {
+            transform: scale(1.05);
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
-<body>
-  <!-- Header -->
-  <header>
-    <h1>Bokka Jai Sai Lakshmi Jahnavi</h1>
-    <p>Data Engineer | Python | SQL | Spark | Airflow</p>
-    <nav>
-      <a href="#profile">Profile</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Project</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Contact</a>
+<body class="bg-slate-100 text-gray-800 leading-relaxed">
+
+    <!-- Fixed Navigation Bar -->
+    <nav class="fixed top-0 left-0 w-full bg-slate-900 text-white shadow-lg z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 py-3 max-w-7xl">
+            <div class="flex justify-center items-center">
+                <div class="hidden md:flex space-x-6 lg:space-x-8">
+                    <a href="#about" class="transition-colors hover:text-blue-400">About</a>
+                    <a href="#experience" class="transition-colors hover:text-blue-400">Experience</a>
+                    <a href="#projects" class="transition-colors hover:text-blue-400">Projects</a>
+                    <a href="#skills" class="transition-colors hover:text-blue-400">Skills</a>
+                    <a href="#education" class="transition-colors hover:text-blue-400">Education</a>
+                    <a href="#accomplishments" class="transition-colors hover:text-blue-400">Awards</a>
+                    <a href="#contact" class="transition-colors hover:text-blue-400">Contact</a>
+                </div>
+            </div>
+        </div>
     </nav>
-  </header>
 
-  <!-- Profile -->
-  <section id="profile">
-    <h2>Profile</h2>
-    <p>
-      Data Engineer with 3 years of experience in designing, developing, and optimizing data pipelines
-      and ETL workflows. Skilled in Python, SQL, Airflow, Spark, and Big Data technologies, with a proven
-      track record of delivering high-performance, scalable, and reliable data solutions.
-    </p>
-  </section>
+    <!-- Hero Section -->
+    <header id="hero" class="relative bg-center bg-cover min-h-screen flex flex-col items-center justify-center text-center text-white hero-bg" style="background-image: url('https://images.unsplash.com/photo-1556155092-490a1ba16284?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');">
+        <div class="absolute inset-0 bg-gray-900 opacity-80"></div>
+        <div class="relative z-10 flex flex-col items-center justify-center h-full p-6 sm:p-8 md:p-12 lg:p-16 rounded-lg">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight mb-4">Bokka Jai Sai Lakshmi Jahnavi</h1>
+            <p class="text-base md:text-lg lg:text-xl font-light max-w-2xl mx-auto">
+                I'm a data engineer who specializes in transforming complex, raw data into a clean and reliable asset. I design and build end-to-end data pipelines that empower businesses to make informed decisions and achieve their goals.
+            </p>
 
-  <!-- Technical Skills -->
-  <section id="skills">
-    <h2>Technical Skills</h2>
-    <div class="skills-grid grid">
-      <div class="card">
-        <h3>Programming Languages</h3>
-        <p>Python, SQL, C++</p>
-      </div>
-      <div class="card">
-        <h3>Big Data Technologies</h3>
-        <p>Spark, PySpark, Spark SQL, Hadoop</p>
-      </div>
-      <div class="card">
-        <h3>Cloud Computing</h3>
-        <p>Azure SQL, ADF, Databricks, Amazon S3, AWS Glue, AWS EC2, Athena</p>
-      </div>
-      <div class="card">
-        <h3>Data Engineering Tools</h3>
-        <p>Data Modelling, Data Warehousing, ETL/ELT Pipelines</p>
-      </div>
-      <div class="card">
-        <h3>Orchestration</h3>
-        <p>Apache Airflow, Apache Oozie</p>
-      </div>
-      <div class="card">
-        <h3>Others</h3>
-        <p>Jenkins, SonarQube, Git, CI/CD, Docker, Kubernetes, Linux Shell Scripting</p>
-      </div>
-    </div>
-  </section>
+            <!-- Compact, Inline Stats Section within Hero -->
+            <div class="relative z-10 w-full mt-8">
+                <div class="flex flex-wrap justify-center items-center gap-4 md:gap-6 max-w-4xl mx-auto">
+                    <!-- Stat Card 1 -->
+                    <div class="flex flex-col items-center p-4 bg-white/10 rounded-xl shadow-md backdrop-blur-sm w-36 h-36">
+                        <div class="w-8 h-8 flex items-center justify-center rounded-full bg-blue-500 text-white mb-2 flex-shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-briefcase">
+                                <rect width="20" height="14" x="2" y="7" rx="2" ry="2"/>
+                                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                            </svg>
+                        </div>
+                        <p class="text-xl font-bold text-white">3+</p>
+                        <p class="text-xs text-gray-200 font-medium">Years of Experience</p>
+                    </div>
+                    <!-- Stat Card 2 -->
+                    <div class="flex flex-col items-center p-4 bg-white/10 rounded-xl shadow-md backdrop-blur-sm w-36 h-36">
+                        <div class="w-8 h-8 flex items-center justify-center rounded-full bg-blue-500 text-white mb-2 flex-shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-cog">
+                                <path d="M9 18H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h7.9a2 2 0 0 1 1.69.81l.9 1.2a2 2 0 0 0 1.67.79H20a2 2 0 0 1 2 2v.9"/>
+                                <circle cx="18" cy="18" r="3"/>
+                                <path d="M18 21v-1m0-4v-1"/>
+                                <path d="m21.2 19.2-.8-.8"/>
+                                <path d="m15.6 15.6.8.8"/>
+                                <path d="M22 18h-1m-4 0h-1"/>
+                                <path d="m19.2 21.2-.8-.8"/>
+                                <path d="m15.6 15.6.8.8"/>
+                            </svg>
+                        </div>
+                        <p class="text-xl font-bold text-white">2+</p>
+                        <p class="text-xs text-gray-200 font-medium">Projects</p>
+                    </div>
+                    <!-- Stat Card 3 -->
+                    <div class="flex flex-col items-center p-4 bg-white/10 rounded-xl shadow-md backdrop-blur-sm w-36 h-36">
+                        <div class="w-8 h-8 flex items-center justify-center rounded-full bg-blue-500 text-white mb-2 flex-shrink-0">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award">
+                                <path d="m15.477 12.895-3.69 3.69a1.5 1.5 0 0 1-2.126 0l-3.69-3.69a1.5 1.5 0 0 1 0-2.126l3.69-3.69a1.5 1.5 0 0 1 2.126 0l3.69 3.69a1.5 1.5 0 0 1 0 2.126Z"/>
+                                <circle cx="12" cy="12" r="10"/>
+                            </svg>
+                        </div>
+                        <p class="text-xl font-bold text-white">1</p>
+                        <p class="text-xs text-gray-200 font-medium">Certification</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
 
-  <!-- Experience -->
-<section id="experience">
-  <h2>Experience</h2>
+    <!-- About Me Section -->
+    <section id="about" class="py-16 md:py-24">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 relative after:content-[''] after:absolute after:bottom-[-8px] after:left-1/2 after:transform after:-translate-x-1/2 after:w-16 after:h-1 after:bg-blue-500 after:rounded-full">About Me</h2>
+            <div class="flex flex-col md:flex-row items-center md:items-start gap-8 md:gap-16">
+                <!-- Profile Photo Placeholder -->
+                <div class="w-40 h-40 bg-gray-300 rounded-full flex items-center justify-center overflow-hidden shadow-lg flex-shrink-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user text-gray-500">
+                        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/>
+                        <circle cx="12" cy="7" r="4"/>
+                    </svg>
+                </div>
+                <!-- About Me Text -->
+                <div class="text-center md:text-left">
+                    <p class="text-lg mb-4">I am a passionate data engineer with <strong>3 years of experience</strong> in building robust and scalable data solutions. My mission is to transform raw, complex data into reliable, actionable insights that drive business decisions and improve operational efficiency. I specialize in designing and deploying end-to-end data pipelines using technologies like <strong>Python, SQL, Apache Airflow,</strong> and <strong>Spark</strong>.</p>
+                    <p class="text-lg">My work is focused on creating automated systems that not only reduce manual effort by a significant margin but also ensure data integrity and accessibility. I thrive on solving complex problems and collaborating with cross-functional teams to build data infrastructures that power impactful projects.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <div class="card">
-    <h3>Optum Global Solutions – Senior Software Engineer</h3>
-    <p><strong>July 2022 – Present</strong></p>
-    <ul>
-      <li>Migrated Oozie workflows to Airflow DAGs, optimizing configurations and building reliable pipelines using Python & Bash.</li>
-      <li>Developed custom Python & Spark utilities for automated data quality checks, large-scale updates, and database maintenance, improving efficiency by 30%.</li>
-      <li>Automated ETL workflows for MySQL migration, Excel–CSV conversion, and SQL Alchemy-based scripts under complex conditions.</li>
-      <li>Implemented scalable ingestion pipelines integrating APIs, cloud storage (AWS S3, Azure SQL), and big data frameworks.</li>
-    </ul>
-  </div>
+    <!-- Experience Section -->
+    <section id="experience" class="py-16 md:py-24">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 relative after:content-[''] after:absolute after:bottom-[-8px] after:left-1/2 after:transform after:-translate-x-1/2 after:w-16 after:h-1 after:bg-blue-500 after:rounded-full">Experience</h2>
+            <div class="bg-white p-8 md:p-10 rounded-xl shadow-lg max-w-4xl mx-auto">
+                <div class="border-b-2 border-blue-500 pb-4 mb-6">
+                    <h3 class="text-2xl font-bold text-slate-900">Optum Global Solutions, Hyderabad</h3>
+                </div>
+                <div class="space-y-8">
+                    <div class="bg-gray-100 p-6 rounded-lg shadow-sm transition-transform duration-300 hover:scale-[1.03]">
+                        <div class="flex justify-between items-baseline mb-2">
+                            <h4 class="text-xl font-bold text-slate-800">Software Engineer</h4>
+                            <span class="text-sm italic text-gray-500 font-medium">(July 2024 – Present)</span>
+                        </div>
+                        <ul class="list-disc ml-6 space-y-1 text-gray-700">
+                            <li>Worked on the <strong>Quality Gap Assessment project</strong> using <strong>AI-based techniques</strong>, where medical reports in PDF format were processed with markdown prompting to extract relevant patient details into structured JSONs—applied advanced filtering and validation to accurately identify missing compliance information—<strong>reducing manual validation effort from 2–3 hours to just 2–3 minutes per report</strong> and significantly improving operational efficiency.</li>
+                            <li>Collaborated with data science and clinical teams to refine extraction logic, improving model accuracy and ensuring compliance with healthcare standards.</li>
+                            <li>Documented processes and extraction methodologies, enabling faster onboarding and knowledge sharing across the team.</li>
+                        </ul>
+                    </div>
+                    <div class="bg-gray-100 p-6 rounded-lg shadow-sm transition-transform duration-300 hover:scale-[1.03]">
+                        <div class="flex justify-between items-baseline mb-2">
+                            <h4 class="text-xl font-bold text-slate-800">Associate Software Engineer</h4>
+                            <span class="text-sm italic text-gray-500 font-medium">(July 2022 – June 2024)</span>
+                        </div>
+                        <ul class="list-disc ml-6 space-y-1 text-gray-700">
+                            <li>Built <strong>Python-based custom functions</strong> for the <strong>Quality Measure Engine</strong>, enabling automated evaluation of patient records against HEDIS clinical guidelines to ensure patients received all required insurance-covered services across measures like blood pressure, pregnancy care, and colorectal cancer screenings, improving accuracy and efficiency in healthcare compliance reporting.</li>
+                            <li>Engineered and deployed an <strong>Apache Airflow DAG</strong> to orchestrate patient reports against the quality measure engine, enabling efficient, error-tracked, and ordered job scheduling.</li>
+                            <li>Developed an automation script using <strong>SQL Alchemy</strong> to insert new measures and related data into the MySQL database annually, <strong>reducing manual effort by 80%</strong> and ensuring timely, error-free updates to critical healthcare compliance datasets for improved data accuracy and operational efficiency.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <div class="card">
-    <h3>LinuxWorld Informatics Pvt Ltd – MLOps Engineer Intern</h3>
-    <p><strong>May 2021 – August 2021 | Remote, India</strong></p>
-    <ul>
-      <li>Implemented CI/CD pipelines using Jenkins and Docker to streamline ML model deployment.</li>
-      <li>Analyzed model performance, achieving a 15% increase in accuracy and a 20% reduction in false positives.</li>
-      <li>Developed and deployed advanced ML models, including a cyber-attack prediction system (confusion matrix) and a character recognition system for car number plates.</li>
-      <li>Showcased expertise in AI-driven security and image processing through real-world applications.</li>
-    </ul>
-  </div>
-</section>
+    <!-- Projects Section -->
+    <section id="projects" class="bg-gray-200 py-16 md:py-24">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 relative after:content-[''] after:absolute after:bottom-[-8px] after:left-1/2 after:transform after:-translate-x-1/2 after:w-16 after:h-1 after:bg-blue-500 after:rounded-full">Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg transition-transform duration-300 hover:scale-[1.03]">
+                    <h3 class="text-2xl font-bold mb-2 text-slate-900">Medical Data Extraction</h3>
+                    <p class="text-sm text-gray-500 mb-4">(ChatGPT API, PyTesseract, OpenCV)</p>
+                    <p class="font-medium text-blue-600 mb-2">Problem Solved:</p>
+                    <p class="text-gray-700 mb-2">Designed and developed a pipeline to extract structured data from unstructured medical records for evaluating the quality of healthcare providers.</p>
+                    <ul class="list-disc ml-6 space-y-1 text-gray-700">
+                        <li>Engineered a robust pipeline to extract key clinical fields.</li>
+                        <li>Implemented robust exponential fallback mechanisms to handle API rate limits.</li>
+                        <li>Utilized OCR and image processing to enhance data extraction from scanned documents.</li>
+                    </ul>
+                </div>
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg transition-transform duration-300 hover:scale-[1.03]">
+                    <h3 class="text-2xl font-bold mb-2 text-slate-900">Spotify Song Insights</h3>
+                    <p class="text-sm text-gray-500 mb-4">(Python, PostgreSQL, Airflow, Docker)</p>
+                    <p class="font-medium text-blue-600 mb-2">Problem Solved:</p>
+                    <p class="text-gray-700 mb-2">Developed a data pipeline to analyze Spotify listening history, providing insights into the most popular tracks recently played.</p>
+                    <ul class="list-disc ml-6 space-y-1 text-gray-700">
+                        <li>Built a comprehensive data pipeline for ETL processes.</li>
+                        <li>Managed and stored song data efficiently in a relational database.</li>
+                        <li>Transformed raw listening data with custom scripts.</li>
+                        <li>Automated the entire workflow with a robust orchestration tool.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <!-- Project -->
-  <section id="projects">
-    <h2>Project</h2>
-    <div class="card">
-      <h3>Medical Data Extraction</h3>
-      <p><strong>Tech Stack:</strong> Python, FastAPI, OpenCV, PyTesseract, ChatGPT API</p>
-      <ul>
-        <li>Designed and developed a pipeline to extract structured data from medical records for healthcare quality evaluation.</li>
-        <li>Integrated ChatGPT API with custom prompts to extract key clinical fields from unstructured text.</li>
-        <li>Implemented fallback mechanisms for API rate limits, processing thousands of charts reliably.</li>
-        <li>Applied OCR & image processing to scanned medical docs, improving accuracy & automation.</li>
-      </ul>
-      <a href="https://github.com/yourgithub/medical-data-extraction" target="_blank">View Project</a>
-    </div>
-  </section>
+    <!-- Skills Section -->
+    <section id="skills" class="bg-gray-200 py-16 md:py-24">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 relative after:content-[''] after:absolute after:bottom-[-8px] after:left-1/2 after:transform after:-translate-x-1/2 after:w-16 after:h-1 after:bg-blue-500 after:rounded-full">Skills</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                <!-- Programming Languages -->
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg transition-transform duration-300 hover:scale-[1.03] group">
+                    <div class="flex flex-col items-center text-center">
+                        <div class="w-16 h-16 bg-gray-300 text-gray-500 rounded-full flex items-center justify-center mb-4 transition-colors duration-300 group-hover:bg-blue-600 group-hover:text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-code">
+                                <polyline points="16 18 22 12 16 6"/>
+                                <polyline points="8 6 2 12 8 18"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2 text-slate-900">Programming Languages</h3>
+                        <ul class="flex flex-wrap justify-center text-sm font-medium">
+                            <li class="bg-gray-300 rounded-full px-3 py-1 m-1">Python</li>
+                            <li class="bg-gray-300 rounded-full px-3 py-1 m-1">SQL</li>
+                            <li class="bg-gray-300 rounded-full px-3 py-1 m-1">C++</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Big Data Technologies -->
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg transition-transform duration-300 hover:scale-[1.03] group">
+                    <div class="flex flex-col items-center text-center">
+                        <div class="w-16 h-16 bg-gray-300 text-gray-500 rounded-full flex items-center justify-center mb-4 transition-colors duration-300 group-hover:bg-blue-600 group-hover:text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-database">
+                                <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                                <path d="M3 5V19A9 3 0 0 0 21 19V5"/>
+                                <path d="M21 12c0 1.66-4.03 3-9 3s-9-1.34-9-3"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2 text-slate-900">Big Data Technologies</h3>
+                        <ul class="flex flex-wrap justify-center text-sm font-medium">
+                            <li class="bg-gray-300 rounded-full px-3 py-1 m-1">Spark</li>
+                            <li class="bg-gray-300 rounded-full px-3 py-1 m-1">PySpark</li>
+                            <li class="bg-gray-300 rounded-full px-3 py-1 m-1">Spark SQL</li>
+                            <li class="bg-gray-300 rounded-full px-3 py-1 m-1">Hadoop</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Cloud Computing -->
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg transition-transform duration-300 hover:scale-[1.03] group">
+                    <div class="flex flex-col items-center text-center">
+                        <div class="w-16 h-16 bg-gray-300 text-gray-500 rounded-full flex items-center justify-center mb-4 transition-colors duration-300 group-hover:bg-blue-600 group-hover:text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cloud">
+                                <path d="M17.5 19H9a7 7 0 1 1 6.71-9h.79a4.5 4.5 0 1 1 0 9Z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2 text-slate-900">Cloud Computing</h3>
+                        <ul class="flex flex-wrap justify-center text-sm font-medium">
+                            <li class="bg-gray-300 rounded-full px-3 py-1 m-1">Azure SQL, ADF</li>
+                            <li class="bg-gray-300 rounded-full px-3 py-1 m-1">AWS S3, Glue, EC2, Athena</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Data Engineering -->
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg transition-transform duration-300 hover:scale-[1.03] group">
+                    <div class="flex flex-col items-center text-center">
+                        <div class="w-16 h-16 bg-gray-300 text-gray-500 rounded-full flex items-center justify-center mb-4 transition-colors duration-300 group-hover:bg-blue-600 group-hover:text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pipeline">
+                                <line x1="16" y1="21" x2="16" y2="3"/>
+                                <polyline points="22 8 16 8 10 16 2 16"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2 text-slate-900">Data Engineering</h3>
+                        <ul class="flex flex-wrap justify-center text-sm font-medium">
+                            <li class="bg-gray-300 rounded-full px-3 py-1 m-1">Data Modeling</li>
+                            <li class="bg-gray-300 rounded-full px-3 py-1 m-1">Data Warehousing</li>
+                            <li class="bg-gray-300 rounded-full px-3 py-1 m-1">ETL/ELT Pipelines</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- Orchestration & Tools -->
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg transition-transform duration-300 hover:scale-[1.03] group">
+                    <div class="flex flex-col items-center text-center">
+                        <div class="w-16 h-16 bg-gray-300 text-gray-500 rounded-full flex items-center justify-center mb-4 transition-colors duration-300 group-hover:bg-blue-600 group-hover:text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-git-merge">
+                                <circle cx="18" cy="18" r="3"/>
+                                <circle cx="6" cy="6" r="3"/>
+                                <path d="M6 21V9a9 9 0 0 0 9 9"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2 text-slate-900">Orchestration & Tools</h3>
+                        <ul class="flex flex-wrap justify-center text-sm font-medium">
+                            <li class="bg-gray-300 rounded-full px-3 py-1 m-1">Apache Airflow</li>
+                            <li class="bg-gray-300 rounded-full px-3 py-1 m-1">Apache Oozie</li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- DevOps Tools -->
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg transition-transform duration-300 hover:scale-[1.03] group">
+                    <div class="flex flex-col items-center text-center">
+                        <div class="w-16 h-16 bg-gray-300 text-gray-500 rounded-full flex items-center justify-center mb-4 transition-colors duration-300 group-hover:bg-blue-600 group-hover:text-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-server">
+                                <rect width="20" height="8" x="2" y="2" rx="2" ry="2"/>
+                                <rect width="20" height="8" x="2" y="14" rx="2" ry="2"/>
+                                <line x1="6" x2="6" y1="6" y2="6"/>
+                                <line x1="6" x2="6" y1="18" y2="18"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2 text-slate-900">DevOps Tools</h3>
+                        <ul class="flex flex-wrap justify-center text-sm font-medium">
+                            <li class="bg-gray-300 rounded-full px-3 py-1 m-1">Jenkins, SonarQube, Git, CI/CD</li>
+                            <li class="bg-gray-300 rounded-full px-3 py-1 m-1">Docker, Kubernetes</li>
+                            <li class="bg-gray-300 rounded-full px-3 py-1 m-1">Linux Shell Scripting</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<!-- Education -->
-<section id="education">
-  <h2>Education</h2>
-  <div class="card">
-    <h3>National Institute of Technology, Silchar</h3>
-    <p>Bachelor of Technology in Electrical Engineering – May 2022</p>
-    <p><strong>Location:</strong> Silchar, Assam</p>
-    <p><strong>CGPA:</strong> 8.46</p>
-  </div>
+    <!-- Education Section -->
+    <section id="education" class="py-16 md:py-24">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 relative after:content-[''] after:absolute after:bottom-[-8px] after:left-1/2 after:transform after:-translate-x-1/2 after:w-16 after:h-1 after:bg-blue-500 after:rounded-full">Education</h2>
+            <div class="space-y-6">
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg transition-transform duration-300 hover:scale-[1.03]">
+                    <h4 class="text-xl font-bold text-slate-800">National Institute of Technology Silchar, Assam</h4>
+                    <p class="text-gray-700">Bachelor of Technology in Electrical Engineering</p>
+                    <p class="text-sm text-gray-500 mt-1">May 2022 | Grade: 8.46 GPA</p>
+                </div>
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg transition-transform duration-300 hover:scale-[1.03]">
+                    <h4 class="text-xl font-bold text-slate-800">Tirumala Mahila Junior Kalasala, Rajahmundry</h4>
+                    <p class="text-gray-700">Board of Intermediate Education Andhra Pradesh</p>
+                    <p class="text-sm text-gray-500 mt-1">April 2018 | Grade: 97.6%</p>
+                </div>
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg transition-transform duration-300 hover:scale-[1.03]">
+                    <h4 class="text-xl font-bold text-slate-800">Aditya Public School, Palakollu</h4>
+                    <p class="text-gray-700">Board of Secondary Education Andhra Pradesh</p>
+                    <p class="text-sm text-gray-500 mt-1">April 2016 | Grade: 9.8 GPA</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <div class="card">
-    <h3>Tirumala Mahila Junior Kalasala, Rajahmundry</h3>
-    <p>Board of Intermediate Education – May 2018</p>
-    <p><strong>Location:</strong> Rajahmundry, Andhra Pradesh</p>
-    <p><strong>Grade:</strong> 97.6%</p>
-  </div>
+    <!-- Accomplishments Section -->
+    <section id="accomplishments" class="bg-gray-200 py-16 md:py-24">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 relative after:content-[''] after:absolute after:bottom-[-8px] after:left-1/2 after:transform after:-translate-x-1/2 after:w-16 after:h-1 after:bg-blue-500 after:rounded-full">Awards</h2>
+            <div class="space-y-6">
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg transition-transform duration-300 hover:scale-[1.03]">
+                    <h4 class="text-xl font-bold text-slate-800">Microsoft Certified Azure Fundamentals – Azure (2024)</h4>
+                </div>
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg transition-transform duration-300 hover:scale-[1.03]">
+                    <h4 class="text-xl font-bold text-slate-800">Diamond Award (2x)</h4>
+                    <p class="text-gray-700 mt-2">Recognized for outstanding teamwork and contributions to HEDIS MY2024 certification and FUH/OMW projects (April & May 2024).</p>
+                </div>
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg transition-transform duration-300 hover:scale-[1.03]">
+                    <h4 class="text-xl font-bold text-slate-800">Valuable Gem Award</h4>
+                    <p class="text-gray-700 mt-2">Awarded for exceptional performance and problem-solving in HEDIS MY2024 certification (April 2024).</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-  <div class="card">
-    <h3>Aditya School, Palakollu</h3>
-    <p>Board of Secondary Education – May 2016</p>
-    <p><strong>Location:</strong> Palakollu, Andhra Pradesh</p>
-    <p><strong>Grade:</strong> 9.8 CGPA</p>
-  </div>
-</section>
+    <!-- Contact Section -->
+    <section id="contact" class="bg-white py-16 md:py-24">
+        <div class="container mx-auto px-4 max-w-7xl text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Let's Connect</h2>
+            <p class="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">Feel free to reach out to me to discuss new opportunities, collaborations, or just to say hi!</p>
+            <div class="flex justify-center items-center space-x-6 md:space-x-8 mb-8">
+                <a href="https://www.linkedin.com/in/lakshmijahnavib/" class="text-gray-800 hover:text-blue-600 transition-colors duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2a2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                        <rect width="4" height="12" x="2" y="9"/>
+                        <circle cx="4" cy="4" r="2"/>
+                    </svg>
+                </a>
+                <a href="https://github.com/Jahnavi241/" class="text-gray-800 hover:text-blue-600 transition-colors duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github">
+                        <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.2c3.2-.3 6.6-1.6 6.6-7.3a5.2 5.2 0 0 0-1.5-3.7c.1-.4.6-1.7-.1-3.6c0 0-1.2-.4-4.2 1.4a15.2 15.2 0 0 0-8 0c-3 1.8-4.2 1.4-4.2 1.4c-.7 1.9-.2 3.2-.1 3.6a5.2 5.2 0 0 0-1.5 3.7c0 5.7 3.4 7 6.6 7.3c-.9.8-1.7 2-1.7 3.6v4"/>
+                        <path d="M9 18c-3 0-5.5-.9-5.5-2.5V11c0-1.6 2.5-2.5 5.5-2.5S15 9.4 15 11v4c0 1.6-2.5 2.5-5.5 2.5z"/>
+                        <path d="M12 11h.01"/>
+                    </svg>
+                </a>
+                <a href="https://leetcode.com/u/code_jahnavi/" class="text-gray-800 hover:text-blue-600 transition-colors duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-code">
+                        <polyline points="16 18 22 12 16 6"/>
+                        <polyline points="8 6 2 12 8 18"/>
+                    </svg>
+                </a>
+                <!-- Email -->
+                <a href="mailto:jahnavib241@gmail.com" class="text-gray-800 hover:text-blue-600 transition-colors duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail">
+                        <rect width="20" height="16" x="2" y="4" rx="2"/>
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                    </svg>
+                </a>
+            </div>
+            <a href="#" class="inline-block bg-blue-600 text-white font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-blue-700 transition-colors duration-300">
+                Download Resume
+            </a>
+        </div>
+    </section>
 
-  <!-- Contact -->
-  <section id="contact">
-    <h2>Contact</h2>
-    <p class="contact">
-      <a href="mailto:jahnavib241@gmail.com">Email</a> |
-      <a href="https://github.com/Jahnavi241/" target="_blank">GitHub</a> |
-      <a href="https://www.linkedin.com/in/lakshmijahnavib/" target="_blank">LinkedIn</a>
-    </p>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    © <span id="year"></span> Sai Lakshmi Tichnavi. Built with ❤️
-  </footer>
-
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
 </body>
 </html>
